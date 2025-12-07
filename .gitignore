@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Ambientes virtuais
+venv/
+env/
+.venv/
+.env/
+
+# SQLite database
+*.sqlite3
+
+# Arquivos de configuração locais
+*.env
+
+# Diretórios de migração do Django
+**/migrations/__pycache__/
+
+# Arquivos de log
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Outros
+.DS_Store
